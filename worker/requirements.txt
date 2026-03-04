@@ -1,0 +1,11 @@
+redis
+rq
+sqlalchemy
+asyncpg
+psycopg2-binary
+pgvector
+langchain
+langgraph
+httpx
+pydantic-settings
+python-dotenv

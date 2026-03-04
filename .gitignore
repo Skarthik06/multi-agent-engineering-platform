@@ -1,0 +1,78 @@
+# ===========================
+# Major SK - .gitignore
+# ===========================
+
+# ---------- Environment & Secrets ----------
+.env
+.env.local
+.env.production
+*.pem
+*.key
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+*.whl
+.venv/
+venv/
+env/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---------- Node / React ----------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+
+# ---------- Docker ----------
+# Don't ignore docker-compose.yml or Dockerfiles (we want those)
+# But ignore temporary docker build artifacts
+*.tar
+docker-compose.override.yml
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Build logs ----------
+build_log*.txt
+
+# ---------- PostgreSQL data ----------
+postgres_data/
+redis_data/
+
+# ---------- Legacy backups ----------
+_legacy_backup/
+
+# ---------- Test artifacts ----------
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# ---------- System / OS ----------
+*.log
+*.tmp
+*.bak
+*.orig
+
+# ---------- Gemini / AI agent artifacts ----------
+.gemini/
